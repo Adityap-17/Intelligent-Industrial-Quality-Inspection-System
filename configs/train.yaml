@@ -1,0 +1,23 @@
+seed: 42
+output_dir: models
+tracking_uri: sqlite:///mlflow.db
+experiment: casting-classification
+models:
+  cnn:
+    epochs: 30
+    lr: 0.001
+    freeze_epochs: 0
+    patience: 8
+  resnet18:
+    epochs: 18          # includes the frozen epochs
+    lr: 0.0001
+    head_lr: 0.001
+    freeze_epochs: 3    # train only the new head first
+    patience: 6
+  efficientnet_b0:
+    epochs: 18
+    lr: 0.0001
+    head_lr: 0.001
+    freeze_epochs: 3
+    patience: 6
+weight_decay: 0.0001

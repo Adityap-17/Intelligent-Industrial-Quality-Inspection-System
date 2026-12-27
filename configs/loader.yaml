@@ -1,0 +1,4 @@
+splits_csv: datasets/metadata/splits.csv
+image_size: 224
+batch_size: 16
+num_workers: 2

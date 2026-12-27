@@ -1,0 +1,8 @@
+raw_root: datasets/raw
+source_dir: datasets/raw/casting_512x512   # originals only, searched recursively
+classes: [ok_front, def_front]
+seed: 42
+split: {train: 0.70, val: 0.15, test: 0.15}
+near_duplicate:          # both conditions must hold
+  max_phash_distance: 20   # out of 256 bits
+  min_correlation: 0.98

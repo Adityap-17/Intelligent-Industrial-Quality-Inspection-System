@@ -1,0 +1,10 @@
+frame_interval: 5        # inspect every Nth frame
+min_contrast: 20         # grey-level std dev; lower means no part in view
+min_frames: 3            # fewer inspected frames: manual review
+defective_fraction: 0.5  # share of frames needed to call a product defective
+simulation:
+  products: 8            # half defective, half OK, from the test split
+  fps: 15
+  frames_per_product: 30
+  gap_frames: 15         # empty frames between products (more than frame_interval)
+  seed: 42

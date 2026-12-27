@@ -1,0 +1,4 @@
+# Applied to the calibrated probability of "defective"
+accept_below: 0.05       # Accepted only below this
+defective_above: 0.95    # Defective only above this; in between: manual review
+similarity_margin: 0.05  # slack below the least familiar validation image
