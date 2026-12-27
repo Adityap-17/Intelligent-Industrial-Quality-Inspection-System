@@ -1,0 +1,14 @@
+path,label,defect_probability
+datasets/raw/casting_512x512/casting_512x512/def_front/cast_def_0_1155.jpeg,def_front,0.4330221712589264
+datasets/raw/casting_512x512/casting_512x512/def_front/cast_def_0_1658.jpeg,def_front,0.37467628717422485
+datasets/raw/casting_512x512/casting_512x512/def_front/cast_def_0_2437.jpeg,def_front,0.21101006865501404
+datasets/raw/casting_512x512/casting_512x512/def_front/cast_def_0_2798.jpeg,def_front,0.38582292199134827
+datasets/raw/casting_512x512/casting_512x512/def_front/cast_def_0_3704.jpeg,def_front,0.1772405207157135
+datasets/raw/casting_512x512/casting_512x512/def_front/cast_def_0_4109.jpeg,def_front,0.24422778189182281
+datasets/raw/casting_512x512/casting_512x512/def_front/cast_def_0_5241.jpeg,def_front,0.3576095998287201
+datasets/raw/casting_512x512/casting_512x512/def_front/cast_def_0_571.jpeg,def_front,0.03622005879878998
+datasets/raw/casting_512x512/casting_512x512/def_front/cast_def_0_7056.jpeg,def_front,0.48553869128227234
+datasets/raw/casting_512x512/casting_512x512/def_front/cast_def_0_7394.jpeg,def_front,0.49700927734375
+datasets/raw/casting_512x512/casting_512x512/def_front/cast_def_0_8208.jpeg,def_front,0.31399795413017273
+datasets/raw/casting_512x512/casting_512x512/def_front/cast_def_0_8617.jpeg,def_front,0.18177102506160736
+datasets/raw/casting_512x512/casting_512x512/def_front/cast_def_0_8838.jpeg,def_front,0.39749979972839355

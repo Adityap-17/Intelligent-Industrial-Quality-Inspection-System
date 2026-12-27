@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+node_modules/
+models/
+mlruns/
+datasets/raw/*
+datasets/processed/*
+!datasets/**/.gitkeep
+# these figures contain dataset images
+reports/sample_images.png
+reports/review_pairs.png
+mlflow.db
+reports/video/
+inspection.db
+storage/

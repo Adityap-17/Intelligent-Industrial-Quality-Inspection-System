@@ -1,0 +1,8 @@
+{
+  "temperature": 1.0,
+  "minimum_similarity": 0.7877824425697326,
+  "validation_outcomes": {
+    "def_front -> defective": 117,
+    "ok_front -> accepted": 78
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "model_version": "efficientnet_b0@2026-12-23T06:50:10.030382+00:00",
+  "rules": {
+    "accept_below": 0.05,
+    "defective_above": 0.95,
+    "similarity_margin": 0.05
+  },
+  "calibration": {
+    "temperature": 1.0,
+    "minimum_similarity": 0.7877824425697326,
+    "validation_outcomes": {
+      "def_front -> defective": 117,
+      "ok_front -> accepted": 78
+    }
+  },
+  "test_images": 195,
+  "metrics_at_0.5": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "missed_defects": 0,
+    "false_alarms": 0
+  },
+  "miss_rate_95pct_upper": 0.03179037682387522,
+  "decision_outcomes": {
+    "def_front -> defective": 117,
+    "ok_front -> accepted": 78
+  }
+}

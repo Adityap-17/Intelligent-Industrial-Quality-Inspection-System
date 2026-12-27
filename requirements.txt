@@ -1,0 +1,19 @@
+# PyTorch is installed separately (CUDA index), see README.md
+numpy>=2.0,<3
+pandas>=2.2
+pillow>=11
+matplotlib>=3.9
+pyyaml>=6
+pytest>=8
+scikit-learn>=1.5
+mlflow>=3,<4
+opencv-python-headless>=4.12
+fastapi
+uvicorn
+sqlalchemy>=2
+pyjwt>=2.10
+argon2-cffi
+python-multipart
+python-dotenv
+httpx
+reportlab
